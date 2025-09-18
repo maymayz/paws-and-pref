@@ -1,23 +1,30 @@
-import logo from './logo.svg';
+
 import './App.css';
+import CatSwiper from './CatSwiper';
+import Summary from './Summary';
+
+
+import React, { useState } from 'react';
 
 function App() {
+  const [liked, setLiked] = useState(null);
+
+  const handleComplete = (likedCats) => {
+    setLiked(likedCats);
+  };
+
+  const handleRestart = () => {
+    setLiked(null);
+  };
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1>Paws and Preferences</h1>
+      {liked === null ? (
+        <CatSwiper onComplete={handleComplete} />
+      ) : (
+        <Summary liked={liked} onRestart={handleRestart} />
+      )}
     </div>
   );
 }
