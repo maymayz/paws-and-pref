@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/paws-and-pref/static/css/main.a5665b40.css",
+    "main.js": "/paws-and-pref/static/js/main.b01179c0.js",
+    "static/js/453.23737b63.chunk.js": "/paws-and-pref/static/js/453.23737b63.chunk.js",
+    "index.html": "/paws-and-pref/index.html",
+    "main.a5665b40.css.map": "/paws-and-pref/static/css/main.a5665b40.css.map",
+    "main.b01179c0.js.map": "/paws-and-pref/static/js/main.b01179c0.js.map",
+    "453.23737b63.chunk.js.map": "/paws-and-pref/static/js/453.23737b63.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a5665b40.css",
+    "static/js/main.b01179c0.js"
+  ]
+}
